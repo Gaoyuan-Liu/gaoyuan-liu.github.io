@@ -5,12 +5,7 @@ I'm currently working at Nanyang Technological University (NTU) as a Research Fe
 
 ### News
 
-2026-10-02 — The co-authored paper titled "Parallelizing Task and Motion Planning in Heterogeneous Dual-Robot Systems Using Satisfiability Solver" is published by *Robotics and Autonomous Systems*. 
-
-2026-09-16 — I am invited to give an oral presentation at the [2026 Shanghai Jiao Tong University School of Medicine International Youth Scholars Forum – Multidisciplinary Intelligent Rehabilitation Sub-forum](https://www.shsmu.edu.cn/irm/info/1017/1860.htm?_refluxos=a10). 
-
-2026-09-15 — Our paper titled "Dual-Modal Motion Planning and Control for Robotic Orchard Pruning Under Uncertainties" is accepted by *IEEE Transactions on Field Robotics*.
-
+2026-12-07 — Our paper titled "Generalized Mean Reflected Mass for Subspace-Aware Robot Motion and Impact Evaluation" is accepted by *IEEE Robotics and Automation Letters*.
 
 
 ### Publications
@@ -66,9 +61,6 @@ Demo, Salon de l'Auto 2023, Brussels, Belgium
 Oral Presentation, Flanders Make 2021 Scientific Conference, Leuven, Belgium  
 Oral Presentation, 33rd Benelux Conference on AI (BNAIC/Benelearn 2021), Luxembourg  
 
-### Blog
-
-[Read my Blog →](/blog/)
 
 ### Contact
 
