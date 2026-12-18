@@ -10,6 +10,9 @@ I'm currently working at Nanyang Technological University (NTU) as a Research Fe
 
 ### Publications
 
+[Generalized Mean Reflected Mass for Subspace-Aware Robot Motion and Impact Evaluation](https://ieeexplore.ieee.org/document/11846089)\
+Chaoyue Fei, Hafsa Nouhi, <span style="text-decoration: underline">Gaoyuan Liu</span>, Tom Lefebvre, Bram Vanderborght, Frederik Ostyn, Guillaume Crevecoeur, and Greet Van de Perre — *IEEE Robotics and Automation Letters*, Dec 2026 [[Video]](https://chaoyuefei.github.io/gmrm/)
+
 [Dual-Modal Motion Planning and Control for Robotic Orchard Pruning Under Uncertainties](https://ieeexplore.ieee.org/document/11701314)\
 <span style="text-decoration: underline">Gaoyuan Liu</span>, Bas Boom, Yuri Durodié, Rathul Nengminza Sangma, Chaoyue Fei, Ann Nowé, Bram Vanderborght — *IEEE Transactions on Field Robotics*, Sep 2026 [[Video]](https://www.youtube.com/watch?v=x2wsG8Kknrg)
 
